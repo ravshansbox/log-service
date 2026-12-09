@@ -8,7 +8,7 @@
   "dependencies": {
     "body-parser": "^2.4.0",
     "express": "^5.2.1",
-    "mongodb": "^3.6.10"
+    "mongodb": "^7.8.0"
   },
   "devDependencies": {
     "env-cmd": "^10.1.0",
