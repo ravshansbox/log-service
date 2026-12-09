@@ -6,7 +6,7 @@
     "start": "env-cmd -e development node-dev src"
   },
   "dependencies": {
-    "body-parser": "^2.3.0",
+    "body-parser": "^2.4.0",
     "express": "^5.2.1",
     "mongodb": "^3.6.10"
   },
